@@ -31,3 +31,12 @@ Core implementation SHA-256: `c87f6e9d3575e542a9fe657607c7b4df90f0e154f60b54fb41
 ## Rights
 
 The SCALE-Sim source and patch are identified in `vendor/scalesim_v3/MODIFICATIONS.md`; the original MIT notice is retained. Project-specific additions have no general reuse licence granted by this publication. Dataset terms remain separate. See `LICENSE` and `NOTICE.md`.
+
+
+## Published archive and citation
+
+Version DOI: https://doi.org/10.5281/zenodo.24747435
+
+The R005 archive contains the reviewed source ZIP at commit 27b38c63af1c6c158abc65fcfb55c61564b8f746, technical documents, saved experiment results and demonstration. Raw matrix archives are omitted; use the pinned-source downloader as described above. Later delivery document revisions do not replace this fixed archive.
+
+Du, H. (2026). VectorBankLab: SRAM Bank Mapping Cost Boundaries and Exact Pruning (Version 0.4.0-research) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24747435
