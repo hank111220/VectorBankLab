@@ -1,0 +1,13 @@
+{
+  "arrival_rate": 2,
+  "columns": 153,
+  "conversion": "Expand symmetric entries, sort by (row,column), one independent read of x[column] per nonzero; x element address equals zero-based column; offered cycle=floor(request_id/arrival_rate).",
+  "dataset": "bcsstk05",
+  "requests": 2423,
+  "rows": 153,
+  "semantics": "A derived SpMV vector-read proxy, not a measured hardware trace.",
+  "source_sha256": "f69d081ee645980a230909473991f5d5edfd3ee1c1637c5dceb3b7a174705eb3",
+  "source_url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk05.mtx.gz",
+  "stored_nnz": 1288,
+  "trace_sha256": "90d9c361c1c80e90bf8093b232f386526542831dda5f247cc2fa62b48f6393cb"
+}

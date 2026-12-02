@@ -1,0 +1,13 @@
+{
+  "arrival_rate": 2,
+  "columns": 261,
+  "conversion": "Expand symmetric entries, sort by (row,column), one independent read of x[column] per nonzero; x element address equals zero-based column; offered cycle=floor(request_id/arrival_rate).",
+  "dataset": "nnc261",
+  "requests": 1500,
+  "rows": 261,
+  "semantics": "A derived SpMV vector-read proxy, not a measured hardware trace.",
+  "source_sha256": "e73f857916653b7782adb04d2e11273d645756a55946af7622e7b92fe2ba90b8",
+  "source_url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/nucl/nnc261.mtx.gz",
+  "stored_nnz": 1500,
+  "trace_sha256": "b9dd7c23363f22c03fd07612ef439c6331fe4f9eec16e8e6f5132c80c22e5269"
+}

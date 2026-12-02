@@ -1,0 +1,52 @@
+{
+  "catalog_version": 1,
+  "data_notice": "Original matrices remain attributed to their named sources. This private evaluation bundle includes unmodified compressed source inputs for reproducibility; no license grant for the matrix collection is asserted.",
+  "datasets": {
+    "bcsstk01": {
+      "discipline": "structural engineering",
+      "filename": "bcsstk01.mtx.gz",
+      "sha256": "567560f75b952d9c14c0d193ded5d80370d7ca26fe49f9e67deee55f22e55699",
+      "source_page": "https://math.nist.gov/MatrixMarket/data/Harwell-Boeing/bcsstruc1/bcsstk01.html",
+      "split": "development",
+      "stored_nnz": 224,
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk01.mtx.gz"
+    },
+    "bcsstk05": {
+      "discipline": "structural engineering",
+      "filename": "bcsstk05.mtx.gz",
+      "sha256": "f69d081ee645980a230909473991f5d5edfd3ee1c1637c5dceb3b7a174705eb3",
+      "source_page": "https://math.nist.gov/MatrixMarket/data/Harwell-Boeing/bcsstruc1/bcsstk05.html",
+      "split": "test",
+      "stored_nnz": 1288,
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk05.mtx.gz"
+    },
+    "nnc261": {
+      "discipline": "nuclear reactor modeling",
+      "filename": "nnc261.mtx.gz",
+      "sha256": "e73f857916653b7782adb04d2e11273d645756a55946af7622e7b92fe2ba90b8",
+      "source_page": "https://math.nist.gov/MatrixMarket/data/Harwell-Boeing/nucl/nnc261.html",
+      "split": "test",
+      "stored_nnz": 1500,
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/nucl/nnc261.mtx.gz"
+    },
+    "west0067": {
+      "discipline": "chemical engineering",
+      "filename": "west0067.mtx.gz",
+      "sha256": "228c55ac4746e8be7bb7f7e03e590d7066cdfe9ba9c06616dd19c04104ff6adb",
+      "source_page": "https://math.nist.gov/MatrixMarket/data/Harwell-Boeing/chemwest/west0067.html",
+      "split": "development",
+      "stored_nnz": 294,
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0067.mtx.gz"
+    },
+    "west0381": {
+      "discipline": "chemical engineering",
+      "filename": "west0381.mtx.gz",
+      "sha256": "661ae9ab09b0f9570f678ffbe544ae5dc3cfa55cd9355f9ae76fed5cee96e259",
+      "source_page": "https://math.nist.gov/MatrixMarket/data/Harwell-Boeing/chemwest/west0381.html",
+      "split": "test",
+      "stored_nnz": 2157,
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0381.mtx.gz"
+    }
+  },
+  "source": "NIST Matrix Market Harwell-Boeing Collection"
+}

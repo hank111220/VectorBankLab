@@ -1,0 +1,9 @@
+{
+  "banks": 8,
+  "issue_width": 2,
+  "bank_latency": 2,
+  "queue_capacity": 32,
+  "window": 8,
+  "age_guard": 16,
+  "xor_shift": 3
+}

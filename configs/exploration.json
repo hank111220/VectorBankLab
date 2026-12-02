@@ -1,0 +1,9 @@
+{
+  "profile": {"banks": 8, "issue_width": 2, "bank_latency": 2, "queue_capacity": 32, "window": 8, "age_guard": 16, "xor_shift": 3},
+  "arrival_rate": 2,
+  "windows": [4, 8],
+  "age_guards": [8, 16],
+  "xor_shifts": [2, 3],
+  "max_p95_ratio": 1.25,
+  "max_checks_per_request": 20.0
+}

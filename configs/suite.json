@@ -1,0 +1,25 @@
+{
+  "arrival_rate": 2,
+  "datasets": ["bcsstk01", "west0067", "bcsstk05", "west0381", "nnc261"],
+  "policies": ["low_fifo", "xor_fifo", "low_window"],
+  "profiles": {
+    "base": {
+      "banks": 8,
+      "issue_width": 2,
+      "bank_latency": 2,
+      "queue_capacity": 32,
+      "window": 8,
+      "age_guard": 16,
+      "xor_shift": 3
+    },
+    "constrained": {
+      "banks": 4,
+      "issue_width": 2,
+      "bank_latency": 3,
+      "queue_capacity": 16,
+      "window": 8,
+      "age_guard": 24,
+      "xor_shift": 3
+    }
+  }
+}

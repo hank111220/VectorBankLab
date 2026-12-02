@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "platform": "macOS",
+  "scope": "Public snapshot downloader, 24 tests, 504 component comparisons, full research run and exact replay",
+  "checks": [
+    {
+      "check": "inputs",
+      "exit_code": 0
+    },
+    {
+      "check": "tests",
+      "exit_code": 0
+    },
+    {
+      "check": "component",
+      "exit_code": 0
+    },
+    {
+      "check": "experiment",
+      "exit_code": 0
+    },
+    {
+      "check": "replay",
+      "exit_code": 0
+    }
+  ],
+  "fresh_Windows_Linux_CI": false,
+  "scientific_core_sha256": "c87f6e9d3575e542a9fe657607c7b4df90f0e154f60b54fb415d01b631831b67"
+}

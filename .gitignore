@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+.DS_Store
+research/data/*.gz
+data/source/*.gz

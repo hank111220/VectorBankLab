@@ -1,0 +1,22 @@
+--- local-0.3.0/read_buffer.py
++++ research-0.4.0/read_buffer.py
+@@ -94,7 +94,7 @@
+         self.req_gen_bandwidth = backing_buf_bw
+ 
+         # Layout modeling
+-        if bank_mapping not in ("original", "line_xor"):
++        if bank_mapping not in ("original", "line_xor", "lowbits", "lowbits_xor"):
+             raise ValueError("bank_mapping must be original or line_xor")
+         if num_bank < 1 or num_port < 1:
+             raise ValueError("num_bank and num_port must be positive")
+@@ -346,6 +346,10 @@
+                   bank_id = column_addr // self.bw_per_bank
+                   if self.bank_mapping == "line_xor":
+                       bank_id ^= (int(line_addr) >> self.bank_xor_shift) & (self.num_bank - 1)
++                  if self.bank_mapping in ("lowbits", "lowbits_xor"):
++                      bank_id = column_addr % self.num_bank
++                      if self.bank_mapping == "lowbits_xor":
++                          bank_id ^= int(line_addr) & (self.num_bank - 1)
+                   assert bank_id < self.num_bank, f"bank id = {bank_id} for column_addr = {column_addr} needs to be smaller than total number of bank = {self.num_bank}"
+                   if line_addr not in concurrent_line_addr[bank_id]:
+                       concurrent_line_addr[bank_id].append(line_addr)

@@ -1,0 +1,201 @@
+{
+  "datasets": [
+    {
+      "family": "bcsstruc1",
+      "name": "bcsstk01",
+      "sha256": "567560f75b952d9c14c0d193ded5d80370d7ca26fe49f9e67deee55f22e55699",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk01.mtx.gz"
+    },
+    {
+      "family": "bcsstruc1",
+      "name": "bcsstk02",
+      "sha256": "cd27f10160c063ae16d07ec99efa61c02b83bb5689ef5009985194d2e59c238a",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk02.mtx.gz"
+    },
+    {
+      "family": "bcsstruc1",
+      "name": "bcsstk03",
+      "sha256": "af8c2febc38a88016b1726fbd0e6dff310b13a47fe81a036ee14604d5b846323",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk03.mtx.gz"
+    },
+    {
+      "family": "bcsstruc1",
+      "name": "bcsstk04",
+      "sha256": "11aa7f961f13eb47752e7f7dddaa5ffb3213c0158ef8bb1f30cae59088771694",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk04.mtx.gz"
+    },
+    {
+      "family": "bcsstruc1",
+      "name": "bcsstk05",
+      "sha256": "f69d081ee645980a230909473991f5d5edfd3ee1c1637c5dceb3b7a174705eb3",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk05.mtx.gz"
+    },
+    {
+      "family": "chemwest",
+      "name": "west0067",
+      "sha256": "228c55ac4746e8be7bb7f7e03e590d7066cdfe9ba9c06616dd19c04104ff6adb",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0067.mtx.gz"
+    },
+    {
+      "family": "chemwest",
+      "name": "west0132",
+      "sha256": "4af0c06f879623d9d41db89a1d9ffef47a7311169976349144c46036216e599d",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0132.mtx.gz"
+    },
+    {
+      "family": "chemwest",
+      "name": "west0156",
+      "sha256": "391a15dc78298d7c6699c4a7e3eaf4069e6e873be4fc319df0504aa0cab80d84",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0156.mtx.gz"
+    },
+    {
+      "family": "chemwest",
+      "name": "west0381",
+      "sha256": "661ae9ab09b0f9570f678ffbe544ae5dc3cfa55cd9355f9ae76fed5cee96e259",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0381.mtx.gz"
+    },
+    {
+      "family": "nucl",
+      "name": "nnc261",
+      "sha256": "e73f857916653b7782adb04d2e11273d645756a55946af7622e7b92fe2ba90b8",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/nucl/nnc261.mtx.gz"
+    },
+    {
+      "family": "bcsstruc1",
+      "name": "bcsstk06",
+      "sha256": "a1cc30e594d4d20d89d7132b517741082d3f3b3501e7e4839142acf4dc1f24d1",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk06.mtx.gz"
+    },
+    {
+      "family": "bcsstruc1",
+      "name": "bcsstk08",
+      "sha256": "5945836beb24009e8a94b58242d9b5c6cfd261117595898149d3fa9c99c084f7",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk08.mtx.gz"
+    },
+    {
+      "family": "bcsstruc1",
+      "name": "bcsstk09",
+      "sha256": "4688c5c78f72e369316796a73cf8e8d9c014d50478285698e40706811472ea5c",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk09.mtx.gz"
+    },
+    {
+      "family": "bcsstruc1",
+      "name": "bcsstk10",
+      "sha256": "4509c305bf1ac80ddeb749530dff43591595a3c8c486603911d71c8f97854c6d",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk10.mtx.gz"
+    },
+    {
+      "family": "chemwest",
+      "name": "west0167",
+      "sha256": "7206dc54a46d2bb958a785d2a6f2de3109c3f53c3b3c4e4ed6d80b212b2d86a3",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0167.mtx.gz"
+    },
+    {
+      "family": "chemwest",
+      "name": "west0479",
+      "sha256": "aa32caf765f8236338e4899ca8434fad56d524020b60a329671223e6c5d68027",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0479.mtx.gz"
+    },
+    {
+      "family": "chemwest",
+      "name": "west0497",
+      "sha256": "83b5f2b48e1b819b1c22fd8bb585df4247446dff96c2d17b9bcca80b94fe445e",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0497.mtx.gz"
+    },
+    {
+      "family": "chemwest",
+      "name": "west0655",
+      "sha256": "8068156c00dba11f7fa1ede8c48a6f59d4acf4f1c2c05874a35a346a5bec5cda",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0655.mtx.gz"
+    },
+    {
+      "family": "lanpro",
+      "name": "nos1",
+      "sha256": "22887f6f2e5d5f45cd93d4ed34e87f4ed34a10e9fe10f7b37e7b467b5ccb6e00",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos1.mtx.gz"
+    },
+    {
+      "family": "lanpro",
+      "name": "nos2",
+      "sha256": "2e64095a3df034ddb4739695c3f37f63a084f8b27c239dcc562a5080255e97ab",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos2.mtx.gz"
+    },
+    {
+      "family": "lanpro",
+      "name": "nos3",
+      "sha256": "83337fac6e0785af7043ba216cb54795b98bcab4903375f14ef23d2fc05e1def",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos3.mtx.gz"
+    },
+    {
+      "family": "lanpro",
+      "name": "nos4",
+      "sha256": "506a9c1a928e090c8fb59cf60b640791d0b0f58c9ee5ad78356202aace9a25de",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos4.mtx.gz"
+    },
+    {
+      "family": "lanpro",
+      "name": "nos5",
+      "sha256": "1317ee84c28a6380793e22ec6e70ceb75b1b5a74cb3765da7200b00e22615f16",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos5.mtx.gz"
+    },
+    {
+      "family": "lanpro",
+      "name": "nos6",
+      "sha256": "474a46ccf889db2ffe466e6b46d0d1b1684b80c360aaba05fc34e3c8fada2095",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos6.mtx.gz"
+    },
+    {
+      "family": "lanpro",
+      "name": "nos7",
+      "sha256": "c0a58a31b26cfef06aa4830940244dbc6dd28730afdd40c7246a0d511eb1c6ed",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos7.mtx.gz"
+    },
+    {
+      "family": "pores",
+      "name": "pores_1",
+      "sha256": "56c6c013f49b7e91c3e30612121a3c4139b3eb2988f92d3b5af2830d616ba8a7",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/pores/pores_1.mtx.gz"
+    },
+    {
+      "family": "pores",
+      "name": "pores_2",
+      "sha256": "6ce05f62291af822cb8be38e33de6a7732a783ad839e30f5066a290338807db1",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/pores/pores_2.mtx.gz"
+    },
+    {
+      "family": "pores",
+      "name": "pores_3",
+      "sha256": "254509c62d170c2cb28ed5868e899e969263bd83b2122047fb0d33836395543b",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/pores/pores_3.mtx.gz"
+    }
+  ],
+  "protocol_sha256": "befe8dc09fad8cd0f539fca5f8d4396871fa2717a0bc4cd353fce21871b3b123"
+}

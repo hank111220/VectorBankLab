@@ -1,0 +1,13 @@
+{
+  "software_version": "0.4.0-research",
+  "snapshot_source": "R003 delivery source",
+  "public_preparation_date": "2026-12-02",
+  "history_policy": "New public snapshot; original private history retained without rewritten identities or fabricated backdated commits",
+  "authorship_policy": "Snapshot publisher and uploader are not necessarily authors of all included code; no new authorship attribution is created by import",
+  "scientific_core_sha256": "c87f6e9d3575e542a9fe657607c7b4df90f0e154f60b54fb415d01b631831b67",
+  "upstream_repository": "https://github.com/scalesim-project/scale-sim-v3",
+  "upstream_commit": "f79d7bc39a80a21fc35bc667967b76a15b311f49",
+  "upstream_licence": "MIT",
+  "public_test_scope": "See PUBLIC_CHECK.json after preparation; historical platform tests remain separate",
+  "original_input_archives_included": false
+}

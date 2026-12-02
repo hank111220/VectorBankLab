@@ -1,0 +1,103 @@
+--- a/scalesim/memory/read_buffer.py
++++ b/scalesim/memory/read_buffer.py
+@@ -61,12 +61,17 @@
+         self.trace_valid = False
+         self.use_ramulator_trace = False
+         self.enable_layout_evaluation = False
++        self.bank_mapping = "original"
++        self.bank_xor_shift = 0
++        self.bank_batch_stats = []
++        self.collect_bank_stats = False
+ 
+     #
+     def set_params(self, backing_buf_obj,
+                    total_size_bytes=1, word_size=1, active_buf_frac=0.9,
+                    hit_latency=1, backing_buf_bw=1, num_bank=1, num_port=2,
+-                   enable_layout_evaluation=False, use_ramulator_trace = False
++                   enable_layout_evaluation=False, use_ramulator_trace = False,
++                   bank_mapping="original", bank_xor_shift=0, collect_bank_stats=False
+                    ):
+         """
+         Method to set the ifmap/filter double buffered memory simulation parameters for
+\ No newline at end of file
+@@ -89,6 +94,20 @@
+         self.req_gen_bandwidth = backing_buf_bw
+ 
+         # Layout modeling
++        if bank_mapping not in ("original", "line_xor"):
++            raise ValueError("bank_mapping must be original or line_xor")
++        if num_bank < 1 or num_port < 1:
++            raise ValueError("num_bank and num_port must be positive")
++        if bank_mapping == "line_xor" and num_bank & (num_bank - 1):
++            raise ValueError("line_xor requires a power-of-two bank count")
++        if not isinstance(bank_xor_shift, int) or isinstance(bank_xor_shift, bool) or bank_xor_shift < 0:
++            raise ValueError("bank_xor_shift must be a nonnegative integer")
++        if not isinstance(collect_bank_stats, bool):
++            raise ValueError("collect_bank_stats must be boolean")
++        self.collect_bank_stats = collect_bank_stats
++        self.bank_mapping = bank_mapping
++        self.bank_xor_shift = bank_xor_shift
++        self.bank_batch_stats = []
+         self.num_bank = num_bank
+         self.num_port = num_port # number of ports per bank
+         self.bw_per_bank = self.req_gen_bandwidth // self.num_bank # bandwidth per bank
+\ No newline at end of file
+@@ -234,18 +253,18 @@
+               for line_id in range(start_id, end_id):
+                   this_set = self.hashed_buffer[line_id]      # O(1) --> accessing hash
+                   if addr in this_set:                        # Checking in a set(), O(1) lookup
+-                      return line_id, list(this_set).index(addr)
++                      return line_id, sorted(this_set).index(addr)
+ 
+           else:
+               for line_id in range(start_id, self.num_lines):
+                   this_set = self.hashed_buffer[line_id]  # O(1) --> accessing hash
+                   if addr in this_set:  # Checking in a set(), O(1) lookup
+-                      return line_id, list(this_set).index(addr)
++                      return line_id, sorted(this_set).index(addr)
+ 
+               for line_id in range(end_id):
+                   this_set = self.hashed_buffer[line_id]  # O(1) --> accessing hash
+                   if addr in this_set:  # Checking in a set(), O(1) lookup
+-                      return line_id, list(this_set).index(addr)
++                      return line_id, sorted(this_set).index(addr)
+           # Fixing for ISSUE #14
+           # return True
+           return -1, -1
+\ No newline at end of file
+@@ -325,13 +344,23 @@
+                   # because data access in compiled layout turns to be contiguious, which accesses the continuous addresses.
+                   # In (contiguous mapping), such multi-bank mapping would result in more bank conflict slowdown.
+                   bank_id = column_addr // self.bw_per_bank
++                  if self.bank_mapping == "line_xor":
++                      bank_id ^= (int(line_addr) >> self.bank_xor_shift) & (self.num_bank - 1)
+                   assert bank_id < self.num_bank, f"bank id = {bank_id} for column_addr = {column_addr} needs to be smaller than total number of bank = {self.num_bank}"
+                   if line_addr not in concurrent_line_addr[bank_id]:
+                       concurrent_line_addr[bank_id].append(line_addr)
+               max_line_request_among_all_banks = 0
+               for bank_id in range(self.num_bank):
+                   max_line_request_among_all_banks = max(len(concurrent_line_addr[bank_id]), max_line_request_among_all_banks)
+-              offset += math.ceil(max_line_request_among_all_banks/self.num_port) - 1
++              conflict_cycles = math.ceil(max_line_request_among_all_banks/self.num_port) - 1
++              offset += conflict_cycles
++              if self.collect_bank_stats:
++                  self.bank_batch_stats.append({
++                      "batch": i,
++                      "arrival_cycle": int(np.asarray(cycle).item()),
++                      "distinct_lines_per_bank": [len(lines) for lines in concurrent_line_addr],
++                      "extra_cycles": conflict_cycles,
++                  })
+               if self.use_ramulator_trace == True:
+                   out_cycles = cycle + offset + dram_stall_cycles
+               else:
+\ No newline at end of file
+@@ -420,7 +449,7 @@
+ 
+         # 4. Update the variables
+         #self.last_prefetch_cycle = int(response_cycles_arr[-1][0])
+-        self.last_prefetch_cycle = int(max(response_cycles_arr))
++        self.last_prefetch_cycle = int(np.max(response_cycles_arr))
+ 
+         # Update the trace matrix
+         self.trace_matrix = np.column_stack((response_cycles_arr, prefetch_requests))
+\ No newline at end of file

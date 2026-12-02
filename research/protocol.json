@@ -1,0 +1,23 @@
+{
+  "version": "0.4.0-research",
+  "created_date": "2026-11-11",
+  "status": "fixed before the first new-data experiment; not externally preregistered",
+  "question": "Can a prefix-only mapping selector reduce modeled resident-SRAM service cycles after charging profiling and migration, and under which workloads does it regress?",
+  "banks": [4, 8],
+  "line_elements": [16, 32],
+  "width": [2, 4, 8],
+  "ports": [1, 2],
+  "prefix_fraction": 0.25,
+  "prefix_sensitivity": [0.1, 0.5],
+  "reuse_epochs": [1, 8, 32],
+  "profiling_candidate_batches_per_cycle": 1,
+  "migration_elements_per_cycle": 16,
+  "bootstrap_seed": 20261111,
+  "bootstrap_resamples": 2000,
+  "split_note": "All five old inputs are development only. New files are assigned before new experiment results. Related matrices are not independent population samples.",
+  "development": {"bcsstruc1": ["bcsstk01", "bcsstk02", "bcsstk03", "bcsstk04", "bcsstk05"], "chemwest": ["west0067", "west0132", "west0156", "west0381"], "nucl": ["nnc261"]},
+  "test": {"bcsstruc1": ["bcsstk06", "bcsstk08", "bcsstk09", "bcsstk10"], "chemwest": ["west0167", "west0479", "west0497", "west0655"], "lanpro": ["nos1", "nos2", "nos3", "nos4", "nos5", "nos6", "nos7"], "pores": ["pores_1", "pores_2", "pores_3"]},
+  "primary_endpoint": "Equal-matrix mean service-cycle reduction at 8 reuse epochs; configurations averaged within each matrix. Report 1 and 32 epochs and all regressions.",
+  "policies": ["original", "xor0", "xor1", "xor2", "xor3", "lowbits", "lowbits_xor"],
+  "limits": "Resident vector and matrix-derived read proxies only. No full accelerator or hardware validation. Selection overhead is an explicit analytical assumption, not measured silicon latency. No claim that XOR or prefix tuning is new."
+}

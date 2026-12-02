@@ -1,0 +1,215 @@
+{
+  "cost_sensitivity": [
+    {
+      "candidate_batches_per_cycle": 1,
+      "epochs": 1,
+      "mean_reduction": -1.5804224934209963,
+      "status": "post-protocol cost counterfactual; same chosen mappings, no measured hardware throughput"
+    },
+    {
+      "candidate_batches_per_cycle": 1,
+      "epochs": 8,
+      "mean_reduction": -0.18223635248482972,
+      "status": "post-protocol cost counterfactual; same chosen mappings, no measured hardware throughput"
+    },
+    {
+      "candidate_batches_per_cycle": 1,
+      "epochs": 32,
+      "mean_reduction": -0.03243069452738332,
+      "status": "post-protocol cost counterfactual; same chosen mappings, no measured hardware throughput"
+    },
+    {
+      "candidate_batches_per_cycle": 4,
+      "epochs": 1,
+      "mean_reduction": -0.39125279579309874,
+      "status": "post-protocol cost counterfactual; same chosen mappings, no measured hardware throughput"
+    },
+    {
+      "candidate_batches_per_cycle": 4,
+      "epochs": 8,
+      "mean_reduction": -0.03359014028134255,
+      "status": "post-protocol cost counterfactual; same chosen mappings, no measured hardware throughput"
+    },
+    {
+      "candidate_batches_per_cycle": 4,
+      "epochs": 32,
+      "mean_reduction": 0.004730858523488472,
+      "status": "post-protocol cost counterfactual; same chosen mappings, no measured hardware throughput"
+    },
+    {
+      "candidate_batches_per_cycle": 16,
+      "epochs": 1,
+      "mean_reduction": -0.09398545853281995,
+      "status": "post-protocol cost counterfactual; same chosen mappings, no measured hardware throughput"
+    },
+    {
+      "candidate_batches_per_cycle": 16,
+      "epochs": 8,
+      "mean_reduction": 0.0035682768761922993,
+      "status": "post-protocol cost counterfactual; same chosen mappings, no measured hardware throughput"
+    },
+    {
+      "candidate_batches_per_cycle": 16,
+      "epochs": 32,
+      "mean_reduction": 0.014020462812872182,
+      "status": "post-protocol cost counterfactual; same chosen mappings, no measured hardware throughput"
+    },
+    {
+      "candidate_batches_per_cycle": 64,
+      "epochs": 1,
+      "mean_reduction": -0.01974253575432051,
+      "status": "post-protocol cost counterfactual; same chosen mappings, no measured hardware throughput"
+    },
+    {
+      "candidate_batches_per_cycle": 64,
+      "epochs": 8,
+      "mean_reduction": 0.012848642223504729,
+      "status": "post-protocol cost counterfactual; same chosen mappings, no measured hardware throughput"
+    },
+    {
+      "candidate_batches_per_cycle": 64,
+      "epochs": 32,
+      "mean_reduction": 0.01634055414970029,
+      "status": "post-protocol cost counterfactual; same chosen mappings, no measured hardware throughput"
+    }
+  ],
+  "family_means_8_epochs": {
+    "bcsstruc1": {
+      "global_fixed": -0.0035591722339228457,
+      "no_overhead": 0.0058402655655917035,
+      "offline_oracle": 0.008929530189321968,
+      "prefix_guarded": -0.19018760972842852
+    },
+    "chemwest": {
+      "global_fixed": -0.00021299736246358829,
+      "no_overhead": 0.0004917371256297171,
+      "offline_oracle": 0.012101791943508541,
+      "prefix_guarded": -0.19286547038097188
+    },
+    "lanpro": {
+      "global_fixed": -3.80116665174345e-05,
+      "no_overhead": 0.03298154786971,
+      "offline_oracle": 0.0382949961805288,
+      "prefix_guarded": -0.16790384598426325
+    },
+    "pores": {
+      "global_fixed": -0.024376369337077333,
+      "no_overhead": 0.014656150619100451,
+      "offline_oracle": 0.019363542528481215,
+      "prefix_guarded": -0.19090503413316356
+    }
+  },
+  "finite_break_even_median": 19.0,
+  "finite_break_even_scenarios": 63,
+  "matrix_means_8_epochs": {
+    "bcsstk06": {
+      "global_fixed": 0.24380082596626262,
+      "no_overhead": 0.7896684956151248,
+      "offline_oracle": 1.2274390697625213,
+      "prefix_guarded": -18.969641554282713
+    },
+    "bcsstk08": {
+      "global_fixed": 0.08582930816002629,
+      "no_overhead": 0.5270113898051249,
+      "offline_oracle": 1.1148415155398108,
+      "prefix_guarded": -17.47616578610182
+    },
+    "bcsstk09": {
+      "global_fixed": -1.509734573539363,
+      "no_overhead": 0.28605500781405935,
+      "offline_oracle": 0.3529218542309352,
+      "prefix_guarded": -20.147600114652445
+    },
+    "bcsstk10": {
+      "global_fixed": -0.24356445415606412,
+      "no_overhead": 0.7333713330023726,
+      "offline_oracle": 0.8766096361955201,
+      "prefix_guarded": -19.481636436334444
+    },
+    "nos1": {
+      "global_fixed": -0.07367387033398821,
+      "no_overhead": 0.0,
+      "offline_oracle": 0.0,
+      "prefix_guarded": -21.946571195603322
+    },
+    "nos2": {
+      "global_fixed": -0.255656557614025,
+      "no_overhead": 0.0,
+      "offline_oracle": 0.0,
+      "prefix_guarded": -21.92077098217431
+    },
+    "nos3": {
+      "global_fixed": -0.859338515513079,
+      "no_overhead": 0.1992047283079589,
+      "offline_oracle": 0.4143129818765276,
+      "prefix_guarded": -20.813837680580814
+    },
+    "nos4": {
+      "global_fixed": -0.23811944952884553,
+      "no_overhead": 0.0,
+      "offline_oracle": 0.1483279395900755,
+      "prefix_guarded": -21.751900893882766
+    },
+    "nos5": {
+      "global_fixed": -1.0998848170372337,
+      "no_overhead": 0.2494171268306046,
+      "offline_oracle": 0.84272205373433,
+      "prefix_guarded": -17.98036699648178
+    },
+    "nos6": {
+      "global_fixed": -0.4754218914296507,
+      "no_overhead": 13.915816392596847,
+      "offline_oracle": 15.218293168396876,
+      "prefix_guarded": -3.9984740980345546
+    },
+    "nos7": {
+      "global_fixed": 2.9754869348946182,
+      "no_overhead": 8.72264526106159,
+      "offline_oracle": 10.182841182772345,
+      "prefix_guarded": -9.12077034222673
+    },
+    "pores_1": {
+      "global_fixed": 0.0,
+      "no_overhead": 0.0,
+      "offline_oracle": 0.09057971014492754,
+      "prefix_guarded": -22.64941781246129
+    },
+    "pores_2": {
+      "global_fixed": -4.309685194033182,
+      "no_overhead": 4.396845185730135,
+      "offline_oracle": 5.711356480554511,
+      "prefix_guarded": -13.074627354647554
+    },
+    "pores_3": {
+      "global_fixed": -3.003225607090019,
+      "no_overhead": 0.0,
+      "offline_oracle": 0.007126567844925884,
+      "prefix_guarded": -21.54746507284022
+    },
+    "west0167": {
+      "global_fixed": -0.09609093302624652,
+      "no_overhead": 0.0,
+      "offline_oracle": 1.3795872870023347,
+      "prefix_guarded": -19.653274513529727
+    },
+    "west0479": {
+      "global_fixed": -0.6433824838402543,
+      "no_overhead": 0.05414603960396039,
+      "offline_oracle": 0.4054454868766971,
+      "prefix_guarded": -19.124086354161022
+    },
+    "west0497": {
+      "global_fixed": 0.9497575865438013,
+      "no_overhead": 0.0,
+      "offline_oracle": 2.663084416693944,
+      "prefix_guarded": -19.29249292296046
+    },
+    "west0655": {
+      "global_fixed": -0.2954831146627355,
+      "no_overhead": 0.1425488106479265,
+      "offline_oracle": 0.3925995868304408,
+      "prefix_guarded": -19.076334361737544
+    }
+  },
+  "test_scenarios": 432
+}

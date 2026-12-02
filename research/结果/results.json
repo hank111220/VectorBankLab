@@ -1,0 +1,917 @@
+{
+  "inputs": [
+    {
+      "address_sequence_sha256": "ab67af71e4781fa89f8e3b50d930e7ba638521326f2005eb09f6379a2dc109b1",
+      "columns": 48,
+      "family": "bcsstruc1",
+      "name": "bcsstk01",
+      "reads": 400,
+      "rows": 48,
+      "sha256": "567560f75b952d9c14c0d193ded5d80370d7ca26fe49f9e67deee55f22e55699",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk01.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "8aff95119b00fed54fab6b880e0e67f1de52e95b4ddac68ae1a996f36be3b6b1",
+      "columns": 66,
+      "family": "bcsstruc1",
+      "name": "bcsstk02",
+      "reads": 4356,
+      "rows": 66,
+      "sha256": "cd27f10160c063ae16d07ec99efa61c02b83bb5689ef5009985194d2e59c238a",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk02.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "6bdc56c78c5af264b2a78e137499926a8f5064da3d8a59dfce449bdb4df722da",
+      "columns": 112,
+      "family": "bcsstruc1",
+      "name": "bcsstk03",
+      "reads": 640,
+      "rows": 112,
+      "sha256": "af8c2febc38a88016b1726fbd0e6dff310b13a47fe81a036ee14604d5b846323",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk03.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "b00eca8640c9850f3d97586082e2a87d1f555adb7d7d60938d52fb54403a2841",
+      "columns": 132,
+      "family": "bcsstruc1",
+      "name": "bcsstk04",
+      "reads": 3648,
+      "rows": 132,
+      "sha256": "11aa7f961f13eb47752e7f7dddaa5ffb3213c0158ef8bb1f30cae59088771694",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk04.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "ca31936f2f58b6f4eb36bf2054601156d0eef13ce5cc34129e6b9cb5373b8bbd",
+      "columns": 153,
+      "family": "bcsstruc1",
+      "name": "bcsstk05",
+      "reads": 2423,
+      "rows": 153,
+      "sha256": "f69d081ee645980a230909473991f5d5edfd3ee1c1637c5dceb3b7a174705eb3",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk05.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "cae2cb6938606dd6432e024a68368cf322c617e55ac9790f4305681ad42e4512",
+      "columns": 67,
+      "family": "chemwest",
+      "name": "west0067",
+      "reads": 294,
+      "rows": 67,
+      "sha256": "228c55ac4746e8be7bb7f7e03e590d7066cdfe9ba9c06616dd19c04104ff6adb",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0067.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "f4b98a9bf2b97f2d947b892b031d47737e16babaa0041436fa2c2d89b6a1fe82",
+      "columns": 132,
+      "family": "chemwest",
+      "name": "west0132",
+      "reads": 414,
+      "rows": 132,
+      "sha256": "4af0c06f879623d9d41db89a1d9ffef47a7311169976349144c46036216e599d",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0132.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "8a217d449dcaa86f31b88402fa15db707565dac2e3ef29264123d56615ee5928",
+      "columns": 156,
+      "family": "chemwest",
+      "name": "west0156",
+      "reads": 371,
+      "rows": 156,
+      "sha256": "391a15dc78298d7c6699c4a7e3eaf4069e6e873be4fc319df0504aa0cab80d84",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0156.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "3f3dd228fa104a0128971004aa6e66db5d2a2ddcbb62df89d7a3acbc18bc0cd0",
+      "columns": 381,
+      "family": "chemwest",
+      "name": "west0381",
+      "reads": 2157,
+      "rows": 381,
+      "sha256": "661ae9ab09b0f9570f678ffbe544ae5dc3cfa55cd9355f9ae76fed5cee96e259",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0381.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "3f6490c3441b763fe4238948a721a3b8f0eb4d40429eb46b7c19a4236e19531f",
+      "columns": 261,
+      "family": "nucl",
+      "name": "nnc261",
+      "reads": 1500,
+      "rows": 261,
+      "sha256": "e73f857916653b7782adb04d2e11273d645756a55946af7622e7b92fe2ba90b8",
+      "split": "development",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/nucl/nnc261.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "566336a38db38b085e28d8e92c0e8962dab5f1a9fef19427fec95953781e8f77",
+      "columns": 420,
+      "family": "bcsstruc1",
+      "name": "bcsstk06",
+      "reads": 7860,
+      "rows": 420,
+      "sha256": "a1cc30e594d4d20d89d7132b517741082d3f3b3501e7e4839142acf4dc1f24d1",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk06.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "b60db541a4223f32f4cb48952a1196ad344e028b4a0f345115a168e981c34749",
+      "columns": 1074,
+      "family": "bcsstruc1",
+      "name": "bcsstk08",
+      "reads": 12960,
+      "rows": 1074,
+      "sha256": "5945836beb24009e8a94b58242d9b5c6cfd261117595898149d3fa9c99c084f7",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk08.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "d2101b4e5dd4d4dce9314955a3dc4f237eb83ac940bb76ee780413d4d36b6940",
+      "columns": 1083,
+      "family": "bcsstruc1",
+      "name": "bcsstk09",
+      "reads": 18437,
+      "rows": 1083,
+      "sha256": "4688c5c78f72e369316796a73cf8e8d9c014d50478285698e40706811472ea5c",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk09.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "7b38be598ce3bf9e469beb8f7d69a7fcae1b3513b2d4549c3dd48bcf69c6e1b6",
+      "columns": 1086,
+      "family": "bcsstruc1",
+      "name": "bcsstk10",
+      "reads": 22070,
+      "rows": 1086,
+      "sha256": "4509c305bf1ac80ddeb749530dff43591595a3c8c486603911d71c8f97854c6d",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc1/bcsstk10.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "1e66895a8a9d9d072c5c72f1af66e1ca2822b8446386eb8239f07cc4c6063fc6",
+      "columns": 167,
+      "family": "chemwest",
+      "name": "west0167",
+      "reads": 507,
+      "rows": 167,
+      "sha256": "7206dc54a46d2bb958a785d2a6f2de3109c3f53c3b3c4e4ed6d80b212b2d86a3",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0167.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "f7958519dfe76d6e1b3c59f727d9ced0e03d587c8b573b3ef47e843d5dd2e566",
+      "columns": 479,
+      "family": "chemwest",
+      "name": "west0479",
+      "reads": 1910,
+      "rows": 479,
+      "sha256": "aa32caf765f8236338e4899ca8434fad56d524020b60a329671223e6c5d68027",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0479.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "754a530851dd5402f99f6b0dfef275a33a8a5f98e08b3affa3e2b76e7558df39",
+      "columns": 497,
+      "family": "chemwest",
+      "name": "west0497",
+      "reads": 1727,
+      "rows": 497,
+      "sha256": "83b5f2b48e1b819b1c22fd8bb585df4247446dff96c2d17b9bcca80b94fe445e",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0497.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "e6dc418a024651885f4f124f213f5bd09ca6094381693f397d65a6e69855c449",
+      "columns": 655,
+      "family": "chemwest",
+      "name": "west0655",
+      "reads": 2854,
+      "rows": 655,
+      "sha256": "8068156c00dba11f7fa1ede8c48a6f59d4acf4f1c2c05874a35a346a5bec5cda",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0655.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "0ac3deec1d605337f4ba6350fbb07872f7aaa90ff5f4dc89ec64ef33a54b059c",
+      "columns": 237,
+      "family": "lanpro",
+      "name": "nos1",
+      "reads": 1017,
+      "rows": 237,
+      "sha256": "22887f6f2e5d5f45cd93d4ed34e87f4ed34a10e9fe10f7b37e7b467b5ccb6e00",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos1.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "30a21e98135043462fea21015878e215780ee57a827f1b5123a58728cdd56841",
+      "columns": 957,
+      "family": "lanpro",
+      "name": "nos2",
+      "reads": 4137,
+      "rows": 957,
+      "sha256": "2e64095a3df034ddb4739695c3f37f63a084f8b27c239dcc562a5080255e97ab",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos2.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "7ad3410a670a00a7b183a8a314e4a8616c349baf609675111ac7d4b74afd165d",
+      "columns": 960,
+      "family": "lanpro",
+      "name": "nos3",
+      "reads": 15844,
+      "rows": 960,
+      "sha256": "83337fac6e0785af7043ba216cb54795b98bcab4903375f14ef23d2fc05e1def",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos3.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "141967b2cd4fa24444a5ae7e5805d4436898996b07a370edaa9197fe56031520",
+      "columns": 100,
+      "family": "lanpro",
+      "name": "nos4",
+      "reads": 594,
+      "rows": 100,
+      "sha256": "506a9c1a928e090c8fb59cf60b640791d0b0f58c9ee5ad78356202aace9a25de",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos4.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "ddb322dc0e71b174369c4ba3045d9575c25e4326db461ab44b3a4b9ae082155d",
+      "columns": 468,
+      "family": "lanpro",
+      "name": "nos5",
+      "reads": 5172,
+      "rows": 468,
+      "sha256": "1317ee84c28a6380793e22ec6e70ceb75b1b5a74cb3765da7200b00e22615f16",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos5.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "4f94edb446f2194a221c7d130d93f97de812cf296cb678c7068e9a7a7232a3ab",
+      "columns": 675,
+      "family": "lanpro",
+      "name": "nos6",
+      "reads": 3255,
+      "rows": 675,
+      "sha256": "474a46ccf889db2ffe466e6b46d0d1b1684b80c360aaba05fc34e3c8fada2095",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos6.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "032d2fa5f82a0dc02ba35a44f515f24f679dd82615f61852172bf7fdd5dac7f2",
+      "columns": 729,
+      "family": "lanpro",
+      "name": "nos7",
+      "reads": 4617,
+      "rows": 729,
+      "sha256": "c0a58a31b26cfef06aa4830940244dbc6dd28730afdd40c7246a0d511eb1c6ed",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/lanpro/nos7.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "e8495c51f0e2151334a9cd12fdc2bad7d3093e271db273c36438cba61698f8d3",
+      "columns": 30,
+      "family": "pores",
+      "name": "pores_1",
+      "reads": 180,
+      "rows": 30,
+      "sha256": "56c6c013f49b7e91c3e30612121a3c4139b3eb2988f92d3b5af2830d616ba8a7",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/pores/pores_1.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "e0d04b9cd36b7ce4f2bd5d8a0f9cb69a3a69860bd7173bc30aa6c2332846b05b",
+      "columns": 1224,
+      "family": "pores",
+      "name": "pores_2",
+      "reads": 9613,
+      "rows": 1224,
+      "sha256": "6ce05f62291af822cb8be38e33de6a7732a783ad839e30f5066a290338807db1",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/pores/pores_2.mtx.gz"
+    },
+    {
+      "address_sequence_sha256": "c36bde88776d8d26d72abfd96c096d08ea19877e3fdd6b544d0c9f9f0aa489f3",
+      "columns": 532,
+      "family": "pores",
+      "name": "pores_3",
+      "reads": 3474,
+      "rows": 532,
+      "sha256": "254509c62d170c2cb28ed5868e899e969263bd83b2122047fb0d33836395543b",
+      "split": "test",
+      "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/pores/pores_3.mtx.gz"
+    }
+  ],
+  "protocol": {
+    "banks": [
+      4,
+      8
+    ],
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 20261111,
+    "created_date": "2026-11-11",
+    "development": {
+      "bcsstruc1": [
+        "bcsstk01",
+        "bcsstk02",
+        "bcsstk03",
+        "bcsstk04",
+        "bcsstk05"
+      ],
+      "chemwest": [
+        "west0067",
+        "west0132",
+        "west0156",
+        "west0381"
+      ],
+      "nucl": [
+        "nnc261"
+      ]
+    },
+    "limits": "Resident vector and matrix-derived read proxies only. No full accelerator or hardware validation. Selection overhead is an explicit analytical assumption, not measured silicon latency. No claim that XOR or prefix tuning is new.",
+    "line_elements": [
+      16,
+      32
+    ],
+    "migration_elements_per_cycle": 16,
+    "policies": [
+      "original",
+      "xor0",
+      "xor1",
+      "xor2",
+      "xor3",
+      "lowbits",
+      "lowbits_xor"
+    ],
+    "ports": [
+      1,
+      2
+    ],
+    "prefix_fraction": 0.25,
+    "prefix_sensitivity": [
+      0.1,
+      0.5
+    ],
+    "primary_endpoint": "Equal-matrix mean service-cycle reduction at 8 reuse epochs; configurations averaged within each matrix. Report 1 and 32 epochs and all regressions.",
+    "profiling_candidate_batches_per_cycle": 1,
+    "question": "Can a prefix-only mapping selector reduce modeled resident-SRAM service cycles after charging profiling and migration, and under which workloads does it regress?",
+    "reuse_epochs": [
+      1,
+      8,
+      32
+    ],
+    "split_note": "All five old inputs are development only. New files are assigned before new experiment results. Related matrices are not independent population samples.",
+    "status": "fixed before the first new-data experiment; not externally preregistered",
+    "test": {
+      "bcsstruc1": [
+        "bcsstk06",
+        "bcsstk08",
+        "bcsstk09",
+        "bcsstk10"
+      ],
+      "chemwest": [
+        "west0167",
+        "west0479",
+        "west0497",
+        "west0655"
+      ],
+      "lanpro": [
+        "nos1",
+        "nos2",
+        "nos3",
+        "nos4",
+        "nos5",
+        "nos6",
+        "nos7"
+      ],
+      "pores": [
+        "pores_1",
+        "pores_2",
+        "pores_3"
+      ]
+    },
+    "version": "0.4.0-research",
+    "width": [
+      2,
+      4,
+      8
+    ]
+  },
+  "scalar_vector_checks": 4704,
+  "source_sha256": "c87f6e9d3575e542a9fe657607c7b4df90f0e154f60b54fb415d01b631831b67",
+  "summary": [
+    {
+      "epochs": 1,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "mean_reduction": 0.0,
+      "median_reduction": 0.0,
+      "method": "original",
+      "regressing_matrices": 0,
+      "winning_matrices": 0,
+      "worst_matrix_reduction": 0.0
+    },
+    {
+      "epochs": 1,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.052826555784678285,
+        -0.0055587243687437084
+      ],
+      "mean_reduction": -0.028294682907738154,
+      "median_reduction": -0.031205383288246045,
+      "method": "xor0",
+      "regressing_matrices": 15,
+      "winning_matrices": 3,
+      "worst_matrix_reduction": -0.1671230030243133
+    },
+    {
+      "epochs": 1,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.042579443905266176,
+        -0.004015614975881118
+      ],
+      "mean_reduction": -0.02046546002666484,
+      "median_reduction": -0.013433941742001632,
+      "method": "xor1",
+      "regressing_matrices": 14,
+      "winning_matrices": 3,
+      "worst_matrix_reduction": -0.17042414245015472
+    },
+    {
+      "epochs": 1,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.028253678451981425,
+        0.006715166454031875
+      ],
+      "mean_reduction": -0.01038319329335264,
+      "median_reduction": -0.008042023407157012,
+      "method": "xor2",
+      "regressing_matrices": 13,
+      "winning_matrices": 4,
+      "worst_matrix_reduction": -0.1241077329337918
+    },
+    {
+      "epochs": 1,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.017921047084953005,
+        0.006243096297519599
+      ],
+      "mean_reduction": -0.005931195629908858,
+      "median_reduction": -0.003655770947753969,
+      "method": "xor3",
+      "regressing_matrices": 11,
+      "winning_matrices": 4,
+      "worst_matrix_reduction": -0.06316856262926802
+    },
+    {
+      "epochs": 1,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.12618084123494422,
+        -0.05105706769338004
+      ],
+      "mean_reduction": -0.08891453164509161,
+      "median_reduction": -0.08593185503342016,
+      "method": "lowbits",
+      "regressing_matrices": 17,
+      "winning_matrices": 1,
+      "worst_matrix_reduction": -0.24254396622317734
+    },
+    {
+      "epochs": 1,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.11975226043159111,
+        -0.060435670868387734
+      ],
+      "mean_reduction": -0.08682788660940555,
+      "median_reduction": -0.07556183303549047,
+      "method": "lowbits_xor",
+      "regressing_matrices": 17,
+      "winning_matrices": 1,
+      "worst_matrix_reduction": -0.2990629718727564
+    },
+    {
+      "epochs": 1,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.01199310328953358,
+        0.0016619931432295303
+      ],
+      "mean_reduction": -0.0049157704479110996,
+      "median_reduction": -0.0024961050588504455,
+      "method": "global_fixed",
+      "regressing_matrices": 13,
+      "winning_matrices": 4,
+      "worst_matrix_reduction": -0.043096851940331825
+    },
+    {
+      "epochs": 1,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -1.6505869913887223,
+        -1.5254633177292998
+      ],
+      "mean_reduction": -1.588528214850141,
+      "median_reduction": -1.5829119896338044,
+      "method": "prefix_naive",
+      "regressing_matrices": 18,
+      "winning_matrices": 0,
+      "worst_matrix_reduction": -1.8119534249969034
+    },
+    {
+      "epochs": 1,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -1.6430657144653749,
+        -1.5176970476701315
+      ],
+      "mean_reduction": -1.580422493420996,
+      "median_reduction": -1.5742362729701953,
+      "method": "prefix_guarded",
+      "regressing_matrices": 18,
+      "winning_matrices": 0,
+      "worst_matrix_reduction": -1.8119534249969034
+    },
+    {
+      "epochs": 1,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        0.001199846508546504,
+        0.02485608850971551
+      ],
+      "mean_reduction": 0.010876014328822558,
+      "median_reduction": 0.00016565989944539812,
+      "method": "no_overhead",
+      "regressing_matrices": 1,
+      "winning_matrices": 9,
+      "worst_matrix_reduction": -0.001214263232402907
+    },
+    {
+      "epochs": 1,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        0.007501296469251995,
+        0.04296004775707787
+      ],
+      "mean_reduction": 0.02279338274335929,
+      "median_reduction": 0.006285175178054287,
+      "method": "offline_oracle",
+      "regressing_matrices": 0,
+      "winning_matrices": 16,
+      "worst_matrix_reduction": 0.0
+    },
+    {
+      "epochs": 8,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "mean_reduction": 0.0,
+      "median_reduction": 0.0,
+      "method": "original",
+      "regressing_matrices": 0,
+      "winning_matrices": 0,
+      "worst_matrix_reduction": 0.0
+    },
+    {
+      "epochs": 8,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.052826555784678285,
+        -0.0055587243687437084
+      ],
+      "mean_reduction": -0.028294682907738154,
+      "median_reduction": -0.031205383288246045,
+      "method": "xor0",
+      "regressing_matrices": 15,
+      "winning_matrices": 3,
+      "worst_matrix_reduction": -0.1671230030243133
+    },
+    {
+      "epochs": 8,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.042579443905266176,
+        -0.004015614975881118
+      ],
+      "mean_reduction": -0.02046546002666484,
+      "median_reduction": -0.013433941742001632,
+      "method": "xor1",
+      "regressing_matrices": 14,
+      "winning_matrices": 3,
+      "worst_matrix_reduction": -0.17042414245015472
+    },
+    {
+      "epochs": 8,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.028253678451981425,
+        0.006715166454031875
+      ],
+      "mean_reduction": -0.01038319329335264,
+      "median_reduction": -0.008042023407157012,
+      "method": "xor2",
+      "regressing_matrices": 13,
+      "winning_matrices": 4,
+      "worst_matrix_reduction": -0.1241077329337918
+    },
+    {
+      "epochs": 8,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.017921047084953005,
+        0.006243096297519599
+      ],
+      "mean_reduction": -0.005931195629908858,
+      "median_reduction": -0.003655770947753969,
+      "method": "xor3",
+      "regressing_matrices": 11,
+      "winning_matrices": 4,
+      "worst_matrix_reduction": -0.06316856262926802
+    },
+    {
+      "epochs": 8,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.12618084123494422,
+        -0.05105706769338004
+      ],
+      "mean_reduction": -0.08891453164509161,
+      "median_reduction": -0.08593185503342016,
+      "method": "lowbits",
+      "regressing_matrices": 17,
+      "winning_matrices": 1,
+      "worst_matrix_reduction": -0.24254396622317734
+    },
+    {
+      "epochs": 8,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.11975226043159111,
+        -0.060435670868387734
+      ],
+      "mean_reduction": -0.08682788660940555,
+      "median_reduction": -0.07556183303549047,
+      "method": "lowbits_xor",
+      "regressing_matrices": 17,
+      "winning_matrices": 1,
+      "worst_matrix_reduction": -0.2990629718727564
+    },
+    {
+      "epochs": 8,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.01199310328953358,
+        0.0016619931432295303
+      ],
+      "mean_reduction": -0.0049157704479110996,
+      "median_reduction": -0.0024961050588504455,
+      "method": "global_fixed",
+      "regressing_matrices": 13,
+      "winning_matrices": 4,
+      "worst_matrix_reduction": -0.043096851940331825
+    },
+    {
+      "epochs": 8,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.20192463629538007,
+        -0.1583969537407045
+      ],
+      "mean_reduction": -0.18257740040518824,
+      "median_reduction": -0.1984928246746659,
+      "method": "prefix_naive",
+      "regressing_matrices": 18,
+      "winning_matrices": 0,
+      "worst_matrix_reduction": -0.22649417812461292
+    },
+    {
+      "epochs": 8,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.2010876492948362,
+        -0.1587849424078744
+      ],
+      "mean_reduction": -0.18223635248482972,
+      "median_reduction": -0.19387064679647453,
+      "method": "prefix_guarded",
+      "regressing_matrices": 18,
+      "winning_matrices": 0,
+      "worst_matrix_reduction": -0.22649417812461292
+    },
+    {
+      "epochs": 8,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        0.002704875024222861,
+        0.03494186596726027
+      ],
+      "mean_reduction": 0.016675960983897613,
+      "median_reduction": 0.001708767694779427,
+      "method": "no_overhead",
+      "regressing_matrices": 0,
+      "winning_matrices": 11,
+      "worst_matrix_reduction": 0.0
+    },
+    {
+      "epochs": 8,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        0.007501296469251995,
+        0.04296004775707787
+      ],
+      "mean_reduction": 0.02279338274335929,
+      "median_reduction": 0.006285175178054287,
+      "method": "offline_oracle",
+      "regressing_matrices": 0,
+      "winning_matrices": 16,
+      "worst_matrix_reduction": 0.0
+    },
+    {
+      "epochs": 32,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "mean_reduction": 0.0,
+      "median_reduction": 0.0,
+      "method": "original",
+      "regressing_matrices": 0,
+      "winning_matrices": 0,
+      "worst_matrix_reduction": 0.0
+    },
+    {
+      "epochs": 32,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.052826555784678285,
+        -0.0055587243687437084
+      ],
+      "mean_reduction": -0.028294682907738154,
+      "median_reduction": -0.031205383288246045,
+      "method": "xor0",
+      "regressing_matrices": 15,
+      "winning_matrices": 3,
+      "worst_matrix_reduction": -0.1671230030243133
+    },
+    {
+      "epochs": 32,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.042579443905266176,
+        -0.004015614975881118
+      ],
+      "mean_reduction": -0.02046546002666484,
+      "median_reduction": -0.013433941742001632,
+      "method": "xor1",
+      "regressing_matrices": 14,
+      "winning_matrices": 3,
+      "worst_matrix_reduction": -0.17042414245015472
+    },
+    {
+      "epochs": 32,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.028253678451981425,
+        0.006715166454031875
+      ],
+      "mean_reduction": -0.01038319329335264,
+      "median_reduction": -0.008042023407157012,
+      "method": "xor2",
+      "regressing_matrices": 13,
+      "winning_matrices": 4,
+      "worst_matrix_reduction": -0.1241077329337918
+    },
+    {
+      "epochs": 32,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.017921047084953005,
+        0.006243096297519599
+      ],
+      "mean_reduction": -0.005931195629908858,
+      "median_reduction": -0.003655770947753969,
+      "method": "xor3",
+      "regressing_matrices": 11,
+      "winning_matrices": 4,
+      "worst_matrix_reduction": -0.06316856262926802
+    },
+    {
+      "epochs": 32,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.12618084123494422,
+        -0.05105706769338004
+      ],
+      "mean_reduction": -0.08891453164509161,
+      "median_reduction": -0.08593185503342016,
+      "method": "lowbits",
+      "regressing_matrices": 17,
+      "winning_matrices": 1,
+      "worst_matrix_reduction": -0.24254396622317734
+    },
+    {
+      "epochs": 32,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.11975226043159111,
+        -0.060435670868387734
+      ],
+      "mean_reduction": -0.08682788660940555,
+      "median_reduction": -0.07556183303549047,
+      "method": "lowbits_xor",
+      "regressing_matrices": 17,
+      "winning_matrices": 1,
+      "worst_matrix_reduction": -0.2990629718727564
+    },
+    {
+      "epochs": 32,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.01199310328953358,
+        0.0016619931432295303
+      ],
+      "mean_reduction": -0.0049157704479110996,
+      "median_reduction": -0.0024961050588504455,
+      "method": "global_fixed",
+      "regressing_matrices": 13,
+      "winning_matrices": 4,
+      "worst_matrix_reduction": -0.043096851940331825
+    },
+    {
+      "epochs": 32,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.047909405186348855,
+        -0.011192871430786483
+      ],
+      "mean_reduction": -0.031939813143229065,
+      "median_reduction": -0.0480922781520047,
+      "method": "prefix_naive",
+      "regressing_matrices": 15,
+      "winning_matrices": 3,
+      "worst_matrix_reduction": -0.05662354453115323
+    },
+    {
+      "epochs": 32,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        -0.0478438993039404,
+        -0.012494227250269387
+      ],
+      "mean_reduction": -0.03243069452738332,
+      "median_reduction": -0.047748819295604386,
+      "method": "prefix_guarded",
+      "regressing_matrices": 15,
+      "winning_matrices": 3,
+      "worst_matrix_reduction": -0.05662354453115323
+    },
+    {
+      "epochs": 32,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        0.0028419265767086303,
+        0.03616310206934301
+      ],
+      "mean_reduction": 0.01729738383979851,
+      "median_reduction": 0.0018806438622694082,
+      "method": "no_overhead",
+      "regressing_matrices": 0,
+      "winning_matrices": 11,
+      "worst_matrix_reduction": 0.0
+    },
+    {
+      "epochs": 32,
+      "matrices": 18,
+      "matrix_cluster_bootstrap_95": [
+        0.007501296469251995,
+        0.04296004775707787
+      ],
+      "mean_reduction": 0.02279338274335929,
+      "median_reduction": 0.006285175178054287,
+      "method": "offline_oracle",
+      "regressing_matrices": 0,
+      "winning_matrices": 16,
+      "worst_matrix_reduction": 0.0
+    }
+  ],
+  "upstream_crosscheck": "separate verification.json",
+  "version": "0.4.0-research"
+}

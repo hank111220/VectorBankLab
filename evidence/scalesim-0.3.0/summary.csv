@@ -1,0 +1,15 @@
+dataset,split,mapping,xor_shift,requests,batches,extra_conflict_cycles,last_completion_cycle
+bcsstk01,development,original,0,400,200,14,214
+bcsstk01,development,line_xor,0,400,200,11,211
+bcsstk01,development,line_xor,1,400,200,4,204
+bcsstk01,development,line_xor,2,400,200,14,214
+west0067,development,original,0,294,147,7,154
+west0067,development,line_xor,0,294,147,16,163
+west0067,development,line_xor,1,294,147,12,159
+west0067,development,line_xor,2,294,147,7,154
+bcsstk05,test,original,0,2423,1212,34,1246
+bcsstk05,test,line_xor,1,2423,1212,54,1266
+nnc261,test,original,0,1500,750,73,823
+nnc261,test,line_xor,1,1500,750,66,816
+west0381,test,original,0,2157,1079,131,1210
+west0381,test,line_xor,1,2157,1079,169,1248

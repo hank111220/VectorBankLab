@@ -1,0 +1,13 @@
+{
+  "arrival_rate": 2,
+  "columns": 381,
+  "conversion": "Expand symmetric entries, sort by (row,column), one independent read of x[column] per nonzero; x element address equals zero-based column; offered cycle=floor(request_id/arrival_rate).",
+  "dataset": "west0381",
+  "requests": 2157,
+  "rows": 381,
+  "semantics": "A derived SpMV vector-read proxy, not a measured hardware trace.",
+  "source_sha256": "661ae9ab09b0f9570f678ffbe544ae5dc3cfa55cd9355f9ae76fed5cee96e259",
+  "source_url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/chemwest/west0381.mtx.gz",
+  "stored_nnz": 2157,
+  "trace_sha256": "bb57f3df67129547c7dbeb85fd5b0062521724ccd860a2491e53904ee3f2bbe9"
+}
